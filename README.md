@@ -142,7 +142,7 @@ lib/
    ALTER TABLE user_profiles ENABLE ROW LEVEL SECURITY;
    ALTER TABLE water_fetch_posts ENABLE ROW LEVEL SECURITY;
 
-   -- Create policies
+   --  Create policies
    CREATE POLICY "Users can view all profiles" ON user_profiles
      FOR SELECT USING (true);
 
